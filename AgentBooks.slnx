@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="AgentHandOff101/AgentHandOff101.csproj" />
+  <Project Path="AgentMiddleware101/AgentMiddleware101.csproj" Id="d6fd9992-ebf6-43e4-98da-23fcf36008f3" />
 </Solution>
